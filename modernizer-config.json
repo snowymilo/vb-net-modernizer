@@ -1,0 +1,55 @@
+{
+  "modernizer": {
+    "version": "1.0.0",
+    "targetFrameworks": [
+      "net6.0",
+      "net8.0"
+    ],
+    "transformations": {
+      "syntax": {
+        "enabled": true,
+        "rules": [
+          "modernize-string-interpolation",
+          "update-linq-syntax",
+          "replace-legacy-constructs",
+          "modernize-exception-handling"
+        ]
+      },
+      "framework": {
+        "enabled": true,
+        "rules": [
+          "migrate-project-format",
+          "update-package-references",
+          "replace-deprecated-apis",
+          "modernize-config-files"
+        ]
+      },
+      "codeQuality": {
+        "enabled": true,
+        "rules": [
+          "apply-naming-conventions",
+          "add-null-checks",
+          "optimize-collections",
+          "modernize-async-patterns"
+        ]
+      }
+    },
+    "exclusions": {
+      "files": [
+        "**/bin/**",
+        "**/obj/**",
+        "**/*.designer.vb",
+        "**/packages/**"
+      ],
+      "patterns": [
+        "*.generated.*",
+        "*.auto.*"
+      ]
+    },
+    "output": {
+      "backupOriginal": true,
+      "generateReport": true,
+      "reportFormat": "html"
+    }
+  }
+}
